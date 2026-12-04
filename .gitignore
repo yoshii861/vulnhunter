@@ -1,0 +1,20 @@
+# ── Python ──────────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ── Secrets & environment ───────────────────────────────
+.env
+.env.*
+!.env.example
+*.secret
+data/.secret
+
+# ── Local data (keep the folder, ignore its contents) ───
+data/*
+!data/.gitkeep
+
+# ── Generated reports (keep the folder, ignore contents) ─
+reports/*
+!reports/.gitkeep
